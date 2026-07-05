@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter for Alya 💌</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:linear-gradient(135deg,#ffd6e7,#ffeaf5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+    background:rgba(255,255,255,.4);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+h1{
+    color:#ff3b87;
+}
+
+#text{
+    margin-top:20px;
+    line-height:1.8;
+    color:#444;
+    font-size:17px;
+    min-height:150px;
+}
+
+.heart{
+    position:absolute;
+    color:pink;
+    font-size:20px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(100vh);}
+    100%{transform:translateY(-10vh);}
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:50px;
+    background:#ff4f94;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💌 A Special Letter</h1>
+
+<div id="text"></div>
+
+<button onclick="location.href='index.html'">
+Finish ❤️
+</button>
+
+</div>
+
+<script>
+
+const message = `
+Hai Nur Alya Nusratina ❤️
+
+SELAMAT HARI LAHIR BABYYKUUU 💝.Lahirnya seorang insan mcm babyy yg buat org bahagia selama hidup orgg. Org nk mintak maap klau org ada buat buat sakit hatii kaa paa tau. Org bahagia sejak kita kenal walaupun dulu org jual mahal tapi sejak ada babyy hidup org semakin berubah hadirnya seorang perempuan yg buat org bahagia setelah umi. Baby nk exam nanti org doakan babyy buat yg terbaik untuk tahun niii lagi ii nk trial nihh…. buat yg sebaik mungkin babyy hasil baby belajaq bersungguh sampai tk sihat insyallah ada sinarnyaa.. org harap sangat baby dapat banggakan ibu abah babyyy jadi anak yg berjaya untuk familyyy…..org kesian kat babyy sampai study tk sihatt org harap hasil usaha babyy tkkan sia ii… org sentiasa support belakang babyy…. hadirnya baby buat kan org bila org rasa sedih org akan cari babyy untuk org luah kannn…. org harap sangatt hubungan kitaa nihh sampai kee pelaminn…. babyy antara org pertama yg family org kenall babyyy…. org sayang babyy sangat ii irg harap babyy berjaya dunia akhirattt…. TERIMA KASIH SAYANGG SBB HADIR DALAM HIDUP ORG BABYY BUAT HIDUP ORG BERWARNA DARI SEBELUM NIHH ORGG HARGAII BABYY ORG SAYANGG BABYYY….moga babyy dapat jadi anak solehah ,jaga solatt dann KALAU BABYY RASA TK SIHAT JGN PRESSURE KAN DIRI BABYY TUHHH …. org kenal babyy, baby org yg kuat hadapi semua benda ….BABY KALAU ADA APAA MASALAH CARI LAHH ORGG KLAU SEDIH CERITA LAH KAT ORGG…… ORG SUKA DENGAQ BABYY MELUAHHH….. ORG SUKA BABYY BERCERITAAA…..ORG SAYANG BABYY KLAU ORG ADA KEKURANGAN TEGUR LAHH KADANG II ORG TK PERASANN.Last word org harap kita BERPEGANG PADA JANJI KITAA OKAYYYY ITUU JAAA I LOP YOU MOREE BABYY AND ADA HADIAH TAPI TK SEBERAPA KLAU ADA FUIT LEBIH ORG LANJA LEBIH LAGII OKAYY SAYANGGG MUAHHHHH …..I LOP YOU MOREE SAYANGGGGGGG 💕💖💞💗💝💘🩷💓
+💖 You are special 💖
+`;
+
+let i = 0;
+
+function typeWriter(){
+    if(i < message.length){
+        document.getElementById("text").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeWriter,40);
+    }
+}
+
+typeWriter();
+
+function createHearts(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.animationDuration = (3+Math.random()*5) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>heart.remove(),6000);
+}
+
+setInterval(createHearts,300);
+</script>
+
+</body>
+</html>

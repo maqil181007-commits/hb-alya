@@ -1,0 +1,220 @@
+<<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Alya 💖</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#ffd6e8,#ffc0cb,#ffeaf5);
+    overflow:hidden;
+    position:relative;
+}
+
+.card{
+    width:90%;
+    max-width:500px;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    animation:fade .8s;
+    z-index:2;
+}
+
+.card img{
+    width:220px;
+    border-radius:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 20px pink;
+}
+
+h1{
+    color:#ff3b87;
+}
+
+p{
+    line-height:1.9;
+    color:#444;
+}
+
+button,
+.download-button{
+    display:inline-block;
+    margin-top:18px;
+    padding:12px 30px;
+    border:none;
+    border-radius:50px;
+    background:#ff4f94;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:.3s;
+}
+
+button:hover,
+.download-button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:absolute;
+    color:pink;
+    font-size:20px;
+    animation:float linear infinite;
+    opacity:.6;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh);
+}
+
+100%{
+transform:translateY(-20vh);
+}
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="music" loop>
+    <source src="The 1975 - About You (Official).mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+<img src="alya.jpeg">
+
+<h1>Happy Birthday Alya 🎂💗</h1>
+
+<p>
+
+Selamat Hari Lahir,
+<b>Nur Alya Nusratina</b>. ❤️
+
+<br><br>
+
+Happy Birthday babyy. 💖
+
+Semoga baby sentiasa sihat,
+dipermudahkan segala urusan,
+dan sentiasa diberi kebahagiaan.
+
+I hope baby terus semangat belajar
+dan semoga keputusan SPM nanti penuh dengan A+.
+
+Maaf sebab org tak pandai buat karangan panjang.
+Org cuma mampu buat website ni untuk baby.
+
+Org harap baby appreciate hadiah kecil ni.
+
+Jaga diri baik-baik ya.
+
+❤️
+
+</p>
+
+<a href="alya.jpeg" download class="download-button">
+📥 Muat Turun Gambar
+</a>
+
+<br>
+
+<button onclick="location.href='gallery.html'">
+Next ➜
+</button>
+
+</div>
+
+<script>
+
+// MUSIC
+const music = document.getElementById("music");
+
+window.addEventListener("load",()=>{
+
+music.play().catch(()=>{
+
+console.log("Autoplay disekat browser");
+
+});
+
+});
+
+document.body.addEventListener("click",()=>{
+
+music.play();
+
+},{once:true});
+
+
+// FLOATING HEART
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},10000);
+
+}
+
+setInterval(createHeart,350);
+
+</script>
+
+</body>
+</html>

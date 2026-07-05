@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Alya 💗</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-hearts"></div>
+  <div class="container">
+    <img src="alya 3.jpeg" class="profile" alt="Alya">
+    <h1>Happy Birthday</h1>
+    <h2>Nur Alya Nusratina 💗</h2>
+    <p class="subtitle">Masukkan PIN untuk membuka hadiah istimewa 🎁</p>
+    <input type="password" id="password" readonly placeholder="••••">
+    <div class="keypad">
+      <button type="button" onclick="addNumber('1')">1</button>
+      <button type="button" onclick="addNumber('2')">2</button>
+      <button type="button" onclick="addNumber('3')">3</button>
+      <button type="button" onclick="addNumber('4')">4</button>
+      <button type="button" onclick="addNumber('5')">5</button>
+      <button type="button" onclick="addNumber('6')">6</button>
+      <button type="button" onclick="addNumber('7')">7</button>
+      <button type="button" onclick="addNumber('8')">8</button>
+      <button type="button" onclick="addNumber('9')">9</button>
+      <button type="button" class="action" onclick="clearPassword()">⌫</button>
+      <button type="button" onclick="addNumber('0')">0</button>
+      <button type="button" class="action" onclick="checkPassword()">❤</button>
+    </div>
+  </div>
+  <audio id="music" src="The 1975 - About You (Official).mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
+
